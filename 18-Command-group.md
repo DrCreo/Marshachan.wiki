@@ -1,0 +1,1 @@
+This command group holds all the nsfw or "not safe for work" commands.

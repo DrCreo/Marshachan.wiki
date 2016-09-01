@@ -1,0 +1,1 @@
+In the admin command group there are a host of commands used for server management and moderation.
